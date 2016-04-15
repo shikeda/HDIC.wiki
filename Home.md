@@ -19,7 +19,7 @@ Welcome to the HDIC wiki!
 * 劉冠偉・李媛・池田証壽, 平安時代漢字字書総合データベースの拡張と和訓対応, 情報処理学会研究報告. 人文科学とコンピュータ研究会報告 2015(4)1-8, 2015年5月16日. http://ci.nii.ac.jp/naid/110009899546
 * 賈智, 『新撰字鏡』における字様の利用について―『干禄字書』の利用箇所の整理と分析―, 第112回訓点語学会研究発表会, 京都大学, 2015年5月10日.
 * 李媛, 關於利用日本資料的《篆隸萬象名義》的本文研究―以《大乘理趣六波羅蜜經釋文》爲例―, 第九屆漢文佛典語言學國際學術研討會曁第三屆佛經音義國際學術研討會, 北海道大学, 2015年8月25-26日.
-* Li Yuan, The Creation of a Tenrei Banshō Meigi Database and its Textual Study, 9th Conference of the European Association of Chinese, Stuttgart University (Germany), 24-25 September 2015. (http://www.ilg.uni-stuttgart.de/EACL9/Abstracts/EACL-9_submission_49.pdf
+* Li Yuan, The Creation of a Tenrei Banshō Meigi Database and its Textual Study, 9th Conference of the European Association of Chinese, Stuttgart University (Germany), 24-25 September 2015. http://www.ilg.uni-stuttgart.de/EACL9/Abstracts/EACL-9_submission_49.pdf
 
 ## Misc 
 * 池田証壽, 古写本解読と電子テキストの共有, 知のフロンティア　北海道大学の研究者はいま(3), pp.8-9, 2014. http://www.hokudai.ac.jp/bureau/nyu/frontier/rpdf/03/03_p008-009.pdf

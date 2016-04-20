@@ -10,7 +10,7 @@ Welcome to the HDIC wiki!
 * 李媛, 『篆隷万象名義』の本文データベースの構築―『玉篇』残巻対応部分を中心にして―, 国語国文研究146,北海道大学国語国文学会, pp.65-80, 2015.
 * 李媛, 埋字と脱字―篆隷万象名義の掲出字数をめぐる問題―, 訓点語と訓点資料135, 訓点語学会, pp.37-56, 2015.
 * 李媛, 關於利用日本資料的《篆隸萬象名義》的本文研究―以《大乘理趣六波羅蜜經釋文》爲例―, 佛經音義研究: 第三屆佛經音義國際學術研討會論文集, 上海: 上海辭書出版社, pp.53-62, 2015.
-* Li Yuan, Shin Woonchul, Kazuhiro Okada , Japanese rendition of Tenrei Bansho Meigi’s definition in early Japanese  lexicography: An essay, Journal of the Graduate School of Letters,Volume 11, Graduate School of Letters Hokkaido University, pp.83-96, 2016. http://hdl.handle.net/2115/61097
+* Li Yuan, Shin Woongchul, Kazuhiro Okada , Japanese rendition of Tenrei Bansho Meigi’s definition in early Japanese  lexicography: An essay, Journal of the Graduate School of Letters,Volume 11, Graduate School of Letters Hokkaido University, pp.83-96, 2016. http://hdl.handle.net/2115/61097
 * 池田証壽, 『大広益会玉篇』データベースの構築と利用―『篆隷万象名義』『新撰字鏡』『大宋重修広韻』との対応―, 情報科学と言語研究, 現代図書, 2016.
 * 池田証壽・李媛・申雄哲・賈智・斎木正直, 平安時代漢字字書のリレーションシップ, 日本語の研究12(2), pp.68-75, 日本語学会, 2016.
 
